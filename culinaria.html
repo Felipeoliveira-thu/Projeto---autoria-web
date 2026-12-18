@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinária de Caicó - Cultura do Seridó</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Cultura do Seridó</h1>
+        <p>Sabores, tradições e receitas típicas do Seridó potiguar</p>
+        <nav aria-label="Menu Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="culinaria.html" class="ativo">Culinária</a></li>
+                <li><a href="festas.html">Festas</a></li>
+                <li><a href="cordel.html">Cordel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <h2>Iguarias Tradicionais de Caicó</h2>
+            <p>A gastronomia caicoense é marcada pela fartura e pelo preparo artesanal. Conheça abaixo os pratos, laticínios e doces que definem a identidade alimentar da cidade.</p>
+        </section>
+        <section class="apresentacao">
+    <h2>Personalize a Dica Gastronômica</h2>
+    <p>Use os controles abaixo para testar a cor de fundo e destacar o texto do cartão:</p>
+
+    <!-- Controles exigidos pelo JavaScript -->
+    <div class="controles-painel">
+        <label for="seletor-fundo">Cor de fundo do cartão:</label>
+        <select id="seletor-fundo">
+            <option value="#FFFFFF">Branco (Padrão)</option>
+            <option value="#F3E9D5">Areia do Seridó</option>
+            <option value="#FEF3C7">Dourado Manteiga</option>
+            <option value="#DCFCE7">Verde Feijão</option>
+        </select>
+
+        <button type="button" id="btn-destaque">Destacar Texto</button>
+        <button type="button" id="btn-restaurar">Restaurar Padrão</button>
+    </div>
+
+    <!-- Alvo que vai mudar de cor e tamanho de fonte -->
+    <article id="painel-alvo">
+        <span class="etiqueta-destaque">SABOR DO SERIDÓ</span>
+        <h3>O Segredo do Almoço Caicoense</h3>
+        <p>A combinação perfeita de Caicó reúne a carne de sol assada na brasa, o arroz de leite cremoso, o feijão verde na nata e um fio generoso de manteiga da terra servidos bem quentes à mesa.</p>
+    </article>
+</section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>1. Arroz de Leite com Carne de Sol</h3>
+            <img src="arrozdeleite.jpeg" alt="Prato de arroz de leite cremoso acompanhado de carne de sol de Caicó" class="img-flutuante">
+            <p>O <strong>arroz de leite com carne de sol</strong> é o carro-chefe dos almoços em Caicó. A carne de sol local é famosa pelo corte preciso e salga equilibrada, ficando macia e suculenta. Já o arroz é cozido lentamente no leite até atingir uma consistência cremosa única.</p>
+            <p class="limpar-float">Geralmente é servido bem quente, formando a dupla mais tradicional dos restaurantes e das festas de família do Seridó.</p>
+        </section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>2. Feijão Verde e Manteiga da Terra</h3>
+            <img src="feijaoverde.jpeg" alt="Tigela com feijão verde cozido e garrafa de manteiga da terra artesanal" class="img-flutuante-direita">
+            <p>Nenhum almoço sertanejo está completo sem o <strong>feijão verde</strong> fresco, cozido com cheiro-verde, cebola e nata. Para finalizar o prato e realçar o sabor, adiciona-se a tradicional <strong>manteiga da terra</strong> (manteiga de garrafa), produzida artesanalmente a partir do creme de leite.</p>
+            <p class="limpar-float">Juntos, o feijão verde e a manteiga da terra garantem o aroma e a riqueza nutricional da culinária regional.</p>
+        </section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>3. Queijo de Coalho e Queijo de Manteiga</h3>
+            <img src="queijocoalho.jpeg" alt="Peça de queijo de coalho produzido em Caicó" class="img-flutuante">
+            <img src="queijodemanteiga.jpeg" alt="Peça de queijo de manteiga produzido em Caicó" class="img-flutuante-direita">
+            <p>Graças à forte pecuária leiteira da região, Caicó é referência na produção de laticínios:</p>
+            <ul>
+                <li><strong>Queijo de Coalho:</strong> Firme, levemente salgado e perfeito para ser assado na brasa sem derreter.</li>
+                <li><strong>Queijo de Manteiga:</strong> Macio, de cor amarelada e sabor intenso, derrete facilmente na boca e acompanha tapiocas e cuscuz.</li>
+            </ul>
+            <p class="limpar-float">Ambos são produzidos diariamente nas queijeiras tradicionais da zona rural do município.</p>
+        </section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>4. Doce de Leite Artesanal</h3>
+            <img src="docedeleite.jpeg" alt="Pote de doce de leite cremoso artesanal produzido no Seridó" class="img-flutuante-direita">
+            <p>Produzido nos engenhos e fazendas da região a partir do leite fresco e açúcar cozidos lentamente no tacho, o <strong>doce de leite</strong> de Caicó destaca-se pela textura aveludada e sabor marcante.</p>
+            <p class="limpar-float">Pode ser encontrado tanto na versão pastosa, servida de colher, quanto em tabletes macios que acompanham muito bem uma fatia de queijo de coalho.</p>
+        </section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>5. Bolacha de Caicó</h3>
+            <img src="bolacha.jpeg" alt="Cesta com bolachas tradicionais assadas nas padarias de Caicó" class="img-flutuante">
+            <p>Conhecida em todo o Rio Grande do Norte, a <strong>bolacha tradicional</strong> de Caicó é assada em fornos artesanais, resultando em uma casquinha dourada e crocante por fora, mas macia e leve por dentro.</p>
+            <p class="limpar-float">É presença obrigatória no café da manhã e no lanche da tarde das famílias seridoenses, sendo também uma das lembranças mais procuradas pelos turistas.</p>
+        </section>
+
+        <section class="apresentacao bloco-culinaria">
+            <h3>6. Filhós com Mel de Engenho</h3>
+            <img src="filhoscommel.jpeg" alt="Prato com filhós dourados regados com mel de engenho" class="img-flutuante-direita">
+            <p>O <strong>filhós</strong> é um doce tradicional preparado com massa leve de farinha de trigo e ovos, frita até ficar bem dourada e aerada, sendo generosamente banhada no mel de engenho.</p>
+            <p class="limpar-float">Muito comum nas festas juninas e durante a Festa de Sant'Ana, simboliza a doçura e a hospitalidade da culinária festiva do sertão.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de Autoria Web - Cultura do Seridó</p>
+        <p>Caicó - Rio Grande do Norte</p>
+    </footer>
+
+</body>
+</html>

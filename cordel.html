@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literatura de Cordel - Cultura do Seridó</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Cultura do Seridó</h1>
+        <p>Versos, rimas e xilogravuras da tradição nordestina</p>
+
+        <nav aria-label="Menu Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="culinaria.html">Culinária</a></li>
+                <li><a href="festas.html">Festas</a></li>
+                <li><a href="cordel.html" class="ativo">Cordel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="apresentacao">
+            <h2>A Literatura de Cordel no Seridó</h2>
+
+            <p>
+                A literatura de cordel é uma das expressões mais marcantes da cultura popular
+                nordestina. Com versos rimados, humor, crítica social e histórias do cotidiano
+                sertanejo, os folhetos atravessam gerações mantendo viva a memória oral do povo.
+            </p>
+
+            <p>
+                No Seridó potiguar, poetas, repentistas e declamadores celebram a fé, a seca,
+                a chuva, o trabalho no campo e as tradições de Caicó por meio da poesia popular
+                e das clássicas capas ilustradas em xilogravura.
+            </p>
+        </section>
+
+        <section class="apresentacao">
+            <h2>Leitura Interativa de Cordel</h2>
+
+            <p>
+                Personalize a visualização do folheto abaixo utilizando os controles de leitura:
+            </p>
+
+            <div class="controles-painel">
+                <label for="seletor-fundo"><strong>Cor do papel:</strong></label>
+                <select id="seletor-fundo">
+                    <option value="#FFFFFF">Branco Padrão</option>
+                    <option value="#F3E9D5">Papel Envelhecido (Bege)</option>
+                    <option value="#E3F2FD">Azul Claro</option>
+                    <option value="#E8F5E9">Verde Suave</option>
+                </select>
+
+                <button type="button" id="btn-destaque">Destacar Leitura</button>
+                <button type="button" id="btn-restaurar">Restaurar Padrão</button>
+            </div>
+
+            <article id="painel-alvo">
+                <span class="etiqueta-destaque">Folheto do Seridó</span>
+
+                <p>
+                    No coração do Seridó,<br>
+                    Onde o sol brilha mais forte,<br>
+                    Caicó guarda sua história<br>
+                    Com bravura, fé e sorte,<br>
+                    Terra de povo guerreiro,<br>
+                    Orgulho do nosso Norte.
+                </p>
+
+                <p>
+                    Tem queijo bom de manteiga,<br>
+                    Carne de sol na brasa,<br>
+                    Festa grande de Sant'Ana<br>
+                    Que todo mundo abraça,<br>
+                    E o verso do cordelista<br>
+                    Que emociona quem passa.
+                </p>
+            </article>
+        </section>
+
+        <section class="apresentacao">
+            <h2>Elementos do Cordel</h2>
+
+            <div class="grade-festas">
+
+                <article class="cartao-festa">
+                    <span class="etiqueta-festa">Arte Visual</span>
+
+                    <img
+                        src="xilogravura.jpg"
+                        alt="Ilustração em xilogravura típica de folhetos de cordel"
+                    >
+
+                    <h3>Xilogravura</h3>
+
+                    <p>
+                        A xilogravura é a técnica de entalhar desenhos na madeira para
+                        imprimir as capas dos folhetos. Seus traços fortes em preto e branco
+                        retratam o sertão, os vaqueiros e as lendas nordestinas.
+                    </p>
+                </article>
+
+                <article class="cartao-festa">
+                    <span class="etiqueta-festa">Poesia Oral</span>
+
+                    <img
+                        src="cordel-folhetos.jpg"
+                        alt="Folhetos de literatura de cordel pendurados em barbante"
+                    >
+
+                    <h3>Métrica e Rima</h3>
+
+                    <p>
+                        Escritos geralmente em sextilhas (estrofes de seis versos), os cordéis
+                        seguem ritmo musical próprio, facilitando a declamação em feiras livres,
+                        escolas e encontros culturais.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto de Autoria Web - Cultura do Seridó</p>
+        <p>Caicó - Rio Grande do Norte</p>
+    </footer>
+
+</body>
+</html>
